@@ -1,0 +1,171 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7fc;
+    color: #333;
+}
+
+/* Navigation */
+nav {
+    background-color: #172554;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Home */
+#home {
+    text-align: center;
+    padding: 120px 20px;
+    background-color: #dbeafe;
+}
+
+#home h1 {
+    font-size: 40px;
+    color: #172554;
+}
+
+#home h2 {
+    color: #2563eb;
+    margin: 15px;
+}
+
+#home p {
+    font-size: 20px;
+    margin: 15px;
+}
+
+#home a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Sections */
+section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #1d4ed8;
+    margin-bottom: 25px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+/* Skills */
+#skills p {
+    display: inline-block;
+    background-color: white;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+/* Projects */
+#projects div {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+/* Contact */
+#contact {
+    background-color: #dbeafe;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+}
+
+#contact input,
+#contact textarea {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 15px auto;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+#contact button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Achievements Section */
+#achievements {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.achievement-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.achievement-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}

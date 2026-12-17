@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divya - My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Divya P</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1>Hello, I'm Divya P</h1>
+        <h2>Computer Science Engineering Student</h2>
+        <p>Aspiring Full Stack Developer</p>
+        <a href="#about">Know More</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am Divya P, a Computer Science Engineering
+            student at Rajalakshmi Engineering College.
+            I am interested in programming and web development.
+            I love learning new technologies and improving my skills.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <p>Java</p>
+        <p>C Programming</p>
+        <p>Python</p>
+        <p>HTML</p>
+        <p>CSS</p>
+        <p>JavaScript</p>
+        <p>SQL</p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div>
+            <h3>Personal Portfolio Website</h3>
+            <p>A website to showcase my skills and projects.</p>
+        </div>
+
+        <div>
+            <h3>Student Management System</h3>
+            <p>A project to manage student information.</p>
+        </div>
+    </section>
+    <li><a href="#achievements">Achievements</a></li>
+
+<!-- Achievements Section -->
+<section id="achievements">
+    <h2>My Achievements</h2>
+
+    <div class="achievement-container">
+        <div class="achievement-card">
+            <h3>Academic Achievement</h3>
+            <p>Add your academic achievements here.</p>
+        </div>
+
+        <div class="achievement-card">
+            <h3>Technical Achievement</h3>
+            <p>Add your technical achievements here.</p>
+        </div>
+
+        <div class="achievement-card">
+            <h3>Other Activities</h3>
+            <p>Add your extracurricular achievements here.</p>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Contact Section -->
+    
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form onsubmit="event.preventDefault(); sendMessage();">
+        <input type="text" id="name"
+            placeholder="Enter your name" required>
+
+        <input type="email" id="email"
+            placeholder="Enter your email" required>
+
+        <textarea id="message"
+            placeholder="Enter your message"
+            required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+    <footer>
+        <p>© 2026 Divya P. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
